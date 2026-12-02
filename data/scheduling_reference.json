@@ -1,0 +1,116 @@
+{
+  "status": "optimal",
+  "message": "",
+  "total_energy_kwh": 0.746,
+  "total_electricity_cost_dt": 0.2238,
+  "schedule": [
+    {
+      "server_id": "S1",
+      "period_id": "T1",
+      "active": 1,
+      "provisioned_cpu": 8,
+      "power_w": 80.0,
+      "energy_kwh": 0.08,
+      "electricity_cost_dt": 0.024
+    },
+    {
+      "server_id": "S2",
+      "period_id": "T1",
+      "active": 1,
+      "provisioned_cpu": 8,
+      "power_w": 124.0,
+      "energy_kwh": 0.124,
+      "electricity_cost_dt": 0.0372
+    },
+    {
+      "server_id": "S3",
+      "period_id": "T1",
+      "active": 1,
+      "provisioned_cpu": 4,
+      "power_w": 138.0,
+      "energy_kwh": 0.138,
+      "electricity_cost_dt": 0.0414
+    },
+    {
+      "server_id": "S1",
+      "period_id": "T2",
+      "active": 1,
+      "provisioned_cpu": 8,
+      "power_w": 80.0,
+      "energy_kwh": 0.08,
+      "electricity_cost_dt": 0.024
+    },
+    {
+      "server_id": "S2",
+      "period_id": "T2",
+      "active": 1,
+      "provisioned_cpu": 4,
+      "power_w": 92.0,
+      "energy_kwh": 0.092,
+      "electricity_cost_dt": 0.0276
+    },
+    {
+      "server_id": "S3",
+      "period_id": "T2",
+      "active": 0,
+      "provisioned_cpu": 0,
+      "power_w": 0.0,
+      "energy_kwh": 0.0,
+      "electricity_cost_dt": 0.0
+    },
+    {
+      "server_id": "S1",
+      "period_id": "T3",
+      "active": 0,
+      "provisioned_cpu": 0,
+      "power_w": 0.0,
+      "energy_kwh": 0.0,
+      "electricity_cost_dt": 0.0
+    },
+    {
+      "server_id": "S2",
+      "period_id": "T3",
+      "active": 1,
+      "provisioned_cpu": 8,
+      "power_w": 124.0,
+      "energy_kwh": 0.124,
+      "electricity_cost_dt": 0.0372
+    },
+    {
+      "server_id": "S3",
+      "period_id": "T3",
+      "active": 0,
+      "provisioned_cpu": 0,
+      "power_w": 0.0,
+      "energy_kwh": 0.0,
+      "electricity_cost_dt": 0.0
+    },
+    {
+      "server_id": "S1",
+      "period_id": "T4",
+      "active": 0,
+      "provisioned_cpu": 0,
+      "power_w": 0.0,
+      "energy_kwh": 0.0,
+      "electricity_cost_dt": 0.0
+    },
+    {
+      "server_id": "S2",
+      "period_id": "T4",
+      "active": 1,
+      "provisioned_cpu": 6,
+      "power_w": 108.0,
+      "energy_kwh": 0.108,
+      "electricity_cost_dt": 0.0324
+    },
+    {
+      "server_id": "S3",
+      "period_id": "T4",
+      "active": 0,
+      "provisioned_cpu": 0,
+      "power_w": 0.0,
+      "energy_kwh": 0.0,
+      "electricity_cost_dt": 0.0
+    }
+  ]
+}
